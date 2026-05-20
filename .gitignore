@@ -1,0 +1,43 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and logs
+.env
+.env.*
+*.log
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# ML model binaries and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Project datasets and generated outputs
+CODE/BACKEND/data/
+CODE/BACKEND/partial code/data/
+CODE/Frontend/front code/static/uploads/
+CODE/Frontend/front code/static/outputs/
+CODE/Frontend/front code/instance/
